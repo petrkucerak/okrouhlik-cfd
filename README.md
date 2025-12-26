@@ -1,1 +1,3 @@
-# okrouhlik-cfd
+# CFD utils for Honza and Petr
+
+

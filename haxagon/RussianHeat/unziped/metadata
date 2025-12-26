@@ -1,0 +1,11 @@
+[global]
+sigrok version=0.5.2-git-a2d6e688
+
+[device 1]
+capturefile=logic-1
+total probes=8
+samplerate=50 kHz
+total analog=0
+probe6=D5
+probe8=D7
+unitsize=1
